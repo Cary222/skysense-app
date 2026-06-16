@@ -4,45 +4,39 @@ import * as React from 'react';
 import {
   Button,
   FocusAwareStatusBar,
+  Image,
   SafeAreaView,
   Text,
   View,
 } from '@/components/ui';
 import { useIsFirstTime } from '@/lib/hooks';
-import { Cover } from './components/cover';
+
+const WELCOME_BG = require('../../../assets/welcomebackground.png');
 
 export function OnboardingScreen() {
   const [_, setIsFirstTime] = useIsFirstTime();
   const router = useRouter();
   return (
-    <View className="flex h-full items-center justify-center">
-      <FocusAwareStatusBar />
-      <View className="w-full flex-1">
-        <Cover />
-      </View>
-      <View className="justify-end">
-        <Text className="my-3 text-center text-5xl font-bold">
-          Obytes Starter
-        </Text>
-        <Text className="mb-2 text-center text-lg text-gray-600">
-          The right way to build your mobile app
-        </Text>
-
-        <Text className="my-1 pt-6 text-left text-lg">
-          🚀 Production-ready
-          {' '}
-        </Text>
-        <Text className="my-1 text-left text-lg">
-          🥷 Developer experience + Productivity
-        </Text>
-        <Text className="my-1 text-left text-lg">
-          🧩 Minimal code and dependencies
-        </Text>
-        <Text className="my-1 text-left text-lg">
-          💪 well maintained third-party libraries
+    <View className="relative size-full bg-black">
+      <FocusAwareStatusBar hidden />
+      <Image
+        source={WELCOME_BG}
+        className="absolute inset-0 size-full"
+        contentFit="cover"
+      />
+      <View className="flex-1 items-center justify-center px-6">
+        <Text
+          className="text-center text-7xl font-bold tracking-widest text-white"
+          style={{
+            textShadowColor: 'rgba(0, 0, 0, 0.6)',
+            textShadowOffset: { width: 0, height: 1 },
+            textShadowRadius: 12,
+          }}
+        >
+          STAR
         </Text>
       </View>
-      <SafeAreaView className="mt-6">
+      <SafeAreaView className="pb-6">
         <Button
           label="Let's Get Started "
           onPress={() => {

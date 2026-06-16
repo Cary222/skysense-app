@@ -1,0 +1,128 @@
+{
+  "account": {
+    "bio": "简介",
+    "change_avatar": "更换头像",
+    "edit": "编辑",
+    "email": "电子邮箱",
+    "model_name": "型号名称",
+    "model_number": "型号号码",
+    "password": "密码",
+    "phone": "手机号",
+    "save": "保存",
+    "title": "账户",
+    "username": "用户名"
+  },
+  "dashboard": {
+    "humidity": "湿度",
+    "last_1h": "1h",
+    "no_data": "暂无数据",
+    "pressure": "气压",
+    "quality_sky": "优质天空",
+    "realtime_trend": "实时趋势（最近 1 小时）",
+    "temperature": "温度",
+    "unit_sqm": "mag/arcsec²"
+  },
+  "detection_frequency": {
+    "hour": "小时",
+    "manual": "手动设置",
+    "minute": "分钟",
+    "one_hour": "1小时",
+    "one_minute": "1分钟",
+    "second": "秒",
+    "ten_minutes": "10分钟",
+    "thirty_minutes": "30分钟",
+    "title": "检测频率",
+    "two_hours": "2小时"
+  },
+  "device": {
+    "connected": "已连接",
+    "device_name": "STAR",
+    "device_not_found": "未找到设备",
+    "discover_title": "发现设备",
+    "not_found": "未找到设备？",
+    "scanning": "正在搜索附近设备...",
+    "section_available": "可用设备",
+    "section_other": "其他设备",
+    "start_using": "开始使用"
+  },
+  "device_detail": {
+    "model_name": "型号名称",
+    "model_number": "型号号码",
+    "name": "名称",
+    "serial_number": "序列号",
+    "title": "STAR",
+    "version": "版本"
+  },
+  "login": {
+    "email_label": "邮箱/手机号码",
+    "password_label": "密码",
+    "register": "注册",
+    "remember": "记住密码",
+    "submit": "登陆",
+    "title": "欢迎来到STAR"
+  },
+  "onboarding": {
+    "message": "欢迎使用 SkySense"
+  },
+  "profile": {
+    "about": "关于",
+    "account": "账户",
+    "detection_frequency": "检测频率",
+    "device": "STAR",
+    "device_management": "设备管理",
+    "device_value": "starbase",
+    "help": "帮助与反馈",
+    "one_minute": "1分钟",
+    "settings": "设置",
+    "title": "个人",
+    "wifi": "WI-FI",
+    "wifi_value": "starbase"
+  },
+  "settings": {
+    "about": "关于",
+    "app_name": "应用名称",
+    "arabic": "阿拉伯语",
+    "chinese": "中文",
+    "english": "英语",
+    "generale": "通用",
+    "github": "Github",
+    "language": "语言",
+    "links": "链接",
+    "logout": "退出登录",
+    "more": "更多",
+    "privacy": "隐私政策",
+    "rate": "评分",
+    "share": "分享",
+    "support": "支持",
+    "support_us": "支持我们",
+    "terms": "服务条款",
+    "theme": {
+      "dark": "深色",
+      "light": "浅色",
+      "system": "跟随系统",
+      "title": "主题"
+    },
+    "title": "设置",
+    "version": "版本",
+    "website": "官网"
+  },
+  "weather": {
+    "all_metrics": "综合指标",
+    "chart_sqm": "SQM（全天趋势）",
+    "chart_tripple": "温度 · 湿度 · 气压",
+    "humidity": "湿度",
+    "pressure": "气压",
+    "sqm": "SQM",
+    "temperature": "温度",
+    "unit_sqm": "mag/arcsec²"
+  },
+  "welcome": "欢迎使用 SkySense",
+  "wifi_detail": {
+    "ip_address": "IP 地址",
+    "mac_address": "MAC 地址",
+    "signal_strength": "信号强度",
+    "ssid": "网络名称",
+    "subnet_mask": "子网掩码",
+    "title": "WI-FI"
+  }
+}

@@ -1,11 +1,88 @@
 {
+  "account": {
+    "bio": "Bio",
+    "change_avatar": "Change Avatar",
+    "edit": "Edit",
+    "email": "Email",
+    "model_name": "Model Name",
+    "model_number": "Model Number",
+    "password": "Password",
+    "phone": "Phone Number",
+    "save": "Save",
+    "title": "Account",
+    "username": "Username"
+  },
+  "dashboard": {
+    "humidity": "Humidity",
+    "last_1h": "1h",
+    "no_data": "No data available",
+    "pressure": "Pressure",
+    "quality_sky": "Quality Sky",
+    "realtime_trend": "Real-time Trend (Last 1h)",
+    "temperature": "Temperature",
+    "unit_sqm": "mag/arcsec²"
+  },
+  "detection_frequency": {
+    "hour": "Hour",
+    "manual": "Manual Setting",
+    "minute": "Minute",
+    "one_hour": "1 hour",
+    "one_minute": "1 minute",
+    "second": "Second",
+    "ten_minutes": "10 minutes",
+    "thirty_minutes": "30 minutes",
+    "title": "Detection Frequency",
+    "two_hours": "2 hours"
+  },
+  "device": {
+    "connected": "Connected",
+    "device_name": "STAR",
+    "device_not_found": "Device Not Found",
+    "discover_title": "Discover Devices",
+    "not_found": "No devices found?",
+    "scanning": "Searching nearby devices...",
+    "section_available": "Available Devices",
+    "section_other": "Other Devices",
+    "start_using": "Start Using"
+  },
+  "device_detail": {
+    "model_name": "Model Name",
+    "model_number": "Model Number",
+    "name": "Name",
+    "serial_number": "Serial Number",
+    "title": "STAR",
+    "version": "Version"
+  },
+  "login": {
+    "email_label": "Email / Phone",
+    "password_label": "Password",
+    "register": "Sign Up",
+    "remember": "Remember me",
+    "submit": "Sign In",
+    "title": "Welcome to STAR"
+  },
   "onboarding": {
     "message": "Welcome to SkySense"
+  },
+  "profile": {
+    "about": "About",
+    "account": "Account",
+    "detection_frequency": "Detection Frequency",
+    "device": "STAR",
+    "device_management": "Device Management",
+    "device_value": "starbase",
+    "help": "Help & Feedback",
+    "one_minute": "1 min",
+    "settings": "Settings",
+    "title": "Profile",
+    "wifi": "WI-FI",
+    "wifi_value": "starbase"
   },
   "settings": {
     "about": "About",
     "app_name": "App Name",
     "arabic": "Arabic",
+    "chinese": "Chinese",
     "english": "English",
     "generale": "General",
     "github": "Github",
@@ -29,5 +106,23 @@
     "version": "Version",
     "website": "Website"
   },
-  "welcome": "Welcome to SkySense"
+  "weather": {
+    "all_metrics": "All Metrics",
+    "chart_sqm": "SQM (All-day Trend)",
+    "chart_tripple": "Temperature · Humidity · Pressure",
+    "humidity": "Humidity",
+    "pressure": "Pressure",
+    "sqm": "SQM",
+    "temperature": "Temperature",
+    "unit_sqm": "mag/arcsec²"
+  },
+  "welcome": "Welcome to SkySense",
+  "wifi_detail": {
+    "ip_address": "IP Address",
+    "mac_address": "MAC Address",
+    "signal_strength": "Signal Strength",
+    "ssid": "SSID",
+    "subnet_mask": "Subnet Mask",
+    "title": "WI-FI"
+  }
 }

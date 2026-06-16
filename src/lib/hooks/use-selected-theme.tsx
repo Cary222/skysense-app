@@ -3,8 +3,8 @@ import { useMMKVString } from 'react-native-mmkv';
 import { Uniwind, useUniwind } from 'uniwind';
 
 import { storage } from '../storage';
+import { STORAGE_KEYS } from '../storage-keys';
 
-const SELECTED_THEME = 'SELECTED_THEME';
 export type ColorSchemeType = 'light' | 'dark' | 'system';
 /**
  * this hooks should only be used while selecting the theme
@@ -15,7 +15,7 @@ export type ColorSchemeType = 'light' | 'dark' | 'system';
  */
 export function useSelectedTheme() {
   const { theme: _theme } = useUniwind();
-  const [theme, _setTheme] = useMMKVString(SELECTED_THEME, storage);
+  const [theme, _setTheme] = useMMKVString(STORAGE_KEYS.SELECTED_THEME, storage);
 
   const setSelectedTheme = React.useCallback(
     (t: ColorSchemeType) => {
@@ -30,7 +30,7 @@ export function useSelectedTheme() {
 }
 // to be used in the root file to load the selected theme from MMKV
 export function loadSelectedTheme() {
-  const theme = storage.getString(SELECTED_THEME);
+  const theme = storage.getString(STORAGE_KEYS.SELECTED_THEME);
   if (theme !== undefined) {
     console.log('theme', theme);
     Uniwind.setTheme(theme as ColorSchemeType);

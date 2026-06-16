@@ -1,11 +1,88 @@
 {
+  "account": {
+    "bio": "نبذة",
+    "change_avatar": "تغيير الصورة الرمزية",
+    "edit": "تعديل",
+    "email": "البريد الإلكتروني",
+    "model_name": "اسم الموديل",
+    "model_number": "رقم الموديل",
+    "password": "كلمة المرور",
+    "phone": "رقم الهاتف",
+    "save": "حفظ",
+    "title": "الحساب",
+    "username": "اسم المستخدم"
+  },
+  "dashboard": {
+    "humidity": "الرطوبة",
+    "last_1h": "1س",
+    "no_data": "لا توجد بيانات",
+    "pressure": "الضغط",
+    "quality_sky": "جودة السماء",
+    "realtime_trend": "الاتجاه في الوقت الفعلي (آخر ساعة)",
+    "temperature": "درجة الحرارة",
+    "unit_sqm": "mag/arcsec²"
+  },
+  "detection_frequency": {
+    "hour": "ساعة",
+    "manual": "إعداد يدوي",
+    "minute": "دقيقة",
+    "one_hour": "ساعة واحدة",
+    "one_minute": "دقيقة واحدة",
+    "second": "ثانية",
+    "ten_minutes": "10 دقائق",
+    "thirty_minutes": "30 دقيقة",
+    "title": "تردد الكشف",
+    "two_hours": "ساعتان"
+  },
+  "device": {
+    "connected": "متصل",
+    "device_name": "STAR",
+    "device_not_found": "لم يتم العثور على الجهاز",
+    "discover_title": "اكتشاف الأجهزة",
+    "not_found": "لم يتم العثور على جهاز؟",
+    "scanning": "جارٍ البحث عن الأجهزة القريبة...",
+    "section_available": "الأجهزة المتاحة",
+    "section_other": "أجهزة أخرى",
+    "start_using": "ابدأ الاستخدام"
+  },
+  "device_detail": {
+    "model_name": "اسم الموديل",
+    "model_number": "رقم الموديل",
+    "name": "الاسم",
+    "serial_number": "الرقم التسلسلي",
+    "title": "STAR",
+    "version": "الإصدار"
+  },
+  "login": {
+    "email_label": "البريد الإلكتروني / الهاتف",
+    "password_label": "كلمة المرور",
+    "register": "تسجيل",
+    "remember": "تذكرني",
+    "submit": "تسجيل الدخول",
+    "title": "مرحبا بكم في STAR"
+  },
   "onboarding": {
     "message": "مرحبا بك في SkySense"
+  },
+  "profile": {
+    "about": "حول",
+    "account": "الحساب",
+    "detection_frequency": "تردد الكشف",
+    "device": "STAR",
+    "device_management": "إدارة الأجهزة",
+    "device_value": "starbase",
+    "help": "المساعدة والملاحظات",
+    "one_minute": "1 دقيقة",
+    "settings": "إعدادات",
+    "title": "الملف الشخصي",
+    "wifi": "WI-FI",
+    "wifi_value": "starbase"
   },
   "settings": {
     "about": "حول التطبيق ",
     "app_name": "اسم التطبيق",
     "arabic": "عربي",
+    "chinese": "صيني",
     "english": "إنجليزي",
     "generale": "عام",
     "github": "جيثب",
@@ -29,5 +106,23 @@
     "version": "إصدار",
     "website": "موقع الكتروني"
   },
-  "welcome": "test arabic"
+  "weather": {
+    "all_metrics": "جميع المقاييس",
+    "chart_sqm": "SQM (اتجاه اليوم الكامل)",
+    "chart_tripple": "درجة الحرارة · الرطوبة · الضغط",
+    "humidity": "الرطوبة",
+    "pressure": "الضغط",
+    "sqm": "SQM",
+    "temperature": "درجة الحرارة",
+    "unit_sqm": "mag/arcsec²"
+  },
+  "welcome": "مرحبا بك في SkySense",
+  "wifi_detail": {
+    "ip_address": "عنوان IP",
+    "mac_address": "عنوان MAC",
+    "signal_strength": "قوة الإشارة",
+    "ssid": "اسم الشبكة",
+    "subnet_mask": "قناع الشبكة الفرعية",
+    "title": "WI-FI"
+  }
 }

@@ -40,6 +40,7 @@ export default function RootLayout() {
         <Stack.Screen name="(app)" options={{ headerShown: false }} />
         <Stack.Screen name="onboarding" options={{ headerShown: false }} />
         <Stack.Screen name="login" options={{ headerShown: false }} />
+        <Stack.Screen name="device-setup" options={{ headerShown: false }} />
       </Stack>
     </Providers>
   );
@@ -51,7 +52,7 @@ function Providers({ children }: { children: React.ReactNode }) {
     <GestureHandlerRootView
       style={styles.container}
       // eslint-disable-next-line better-tailwindcss/no-unknown-classes
-      className={theme.dark ? `dark` : undefined}
+      className={theme.dark ? 'dark' : 'light'}
     >
       <KeyboardProvider>
         <ThemeProvider value={theme}>

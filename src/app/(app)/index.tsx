@@ -1,1 +1,1 @@
-export { DashboardScreen as default } from '@/features/skysense/dashboard-screen';
+export { DashboardScreen as default } from '@/features/dashboard/dashboard-screen';

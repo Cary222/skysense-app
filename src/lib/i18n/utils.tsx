@@ -9,13 +9,12 @@ import { I18nManager, NativeModules, Platform } from 'react-native';
 import { useMMKVString } from 'react-native-mmkv';
 import RNRestart from 'react-native-restart';
 import { storage } from '../storage';
+import { STORAGE_KEYS } from '../storage-keys';
 
 type DefaultLocale = typeof resources.en.translation;
 export type TxKeyPath = RecursiveKeyOf<DefaultLocale>;
 
-export const LOCAL = 'local';
-
-export const getLanguage = () => storage.getString(LOCAL); // 'Marc' getItem<Language | undefined>(LOCAL);
+export const getLanguage = () => storage.getString(STORAGE_KEYS.LANGUAGE);
 
 export const translate = memoize(
   (key: TxKeyPath, options = undefined) =>
@@ -43,7 +42,7 @@ export function changeLanguage(lang: Language) {
 }
 
 export function useSelectedLanguage() {
-  const [language, setLang] = useMMKVString(LOCAL);
+  const [language, setLang] = useMMKVString(STORAGE_KEYS.LANGUAGE);
 
   const setLanguage = useCallback(
     (lang: Language) => {
